@@ -2,9 +2,9 @@
 
 ## Module 1 : Web & DNS 
 
-* Service Web : 
+### Service Web : 
 
-Installation 
+### Service DNS
 
 ## Module 2 : Mail 
 
