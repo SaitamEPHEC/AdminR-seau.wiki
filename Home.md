@@ -4,7 +4,26 @@
 
 ### Service Web : 
 
-### Service DNS
+* Installer le service : 
+ 
+* Configurer le service : 
+
+* Maintenir le service : 
+
+* Procédure de validation : 
+
+* Comment troubleshooter le service :  
+
+### Service DNS : 
+* Installer le service : 
+ 
+* Configurer le service : 
+
+* Maintenir le service : 
+
+* Procédure de validation : 
+
+* Comment troubleshooter le service :  
 
 ## Module 2 : Mail 
 
