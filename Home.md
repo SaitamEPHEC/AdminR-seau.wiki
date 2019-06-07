@@ -1,6 +1,6 @@
 # Projet : WoodyToys
 
-## Module 1 : Web & DNS 
+## Cahier des charges
 
 ### Service Web : 
 
