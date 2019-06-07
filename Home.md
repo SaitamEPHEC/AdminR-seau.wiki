@@ -12,6 +12,6 @@
 * Mise en place d'un serveur Mail 
     1. Adresse mail fournies à chaque employé : nom.prenom@woodytoys.be
     2. Adresse mail génériques : 
-      * contact@woodytoys.be, redirigée chez la secrétaire
-      * b2b@woodytoys.be, redirigée sur les commerciaux
+       contact@woodytoys.be, redirigée chez la secrétaire
+       b2b@woodytoys.be, redirigée sur les commerciaux
 * Mise en place de la VoIP 
