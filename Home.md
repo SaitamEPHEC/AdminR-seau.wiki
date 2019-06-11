@@ -40,3 +40,4 @@ Atelier:      4000 Atelier
 ## Schéma Logique
 
 ## Schéma Physique
+![Schéma logique ](https://github.com/SaitamEPHEC/AdminR-seau/blob/master/Sch%C3%A9ma%20Physique.xml)
