@@ -22,19 +22,20 @@
     5. L'atelier dispose d'un poste de téléphonie permettant de joindre tous les autres départements.
     6. Le directeur et la secrétaire possèdent eux aussi une numéro. Seul la secrétaire peut joindre le directeur. Les deux peuvent appeler autant appeler le personnel intérieur qu'extérieur.
     7. Le plan de numérotation VoIp a été créé comme tel :
-Direction :   * 1000 Directeur
-              * 1001 Secrétaire
-              * 1099 VoiceMail Direction
-Comptabilité: * 2000 Service Comptable
-              2001 Comptable 1
-              2002 Comptable 2
-              2099 VoiceMail Comptabilité
-Commercial:   3000 Service Commercial
-              3001 Commercial 1
-              3002 Commercial 2
-              3099 VoiceMail Commercial
-Atelier:      4000 Atelier
-              4099 VoiceMail Atelier
+Direction :   1000 Directeur  
+              1001 Secrétaire  
+              1099 VoiceMail Direction  
+Comptabilité: 2000 Service Comptable  
+              2001 Comptable 1  
+              2002 Comptable 2  
+              2099 VoiceMail Comptabilité  
+Commercial:   3000 Service Commercial  
+              3001 Commercial 1  
+              3002 Commercial 2  
+              3099 VoiceMail Commercial  
+Atelier:      4000 Atelier  
+              4099 VoiceMail Atelier  
+
 
 # Schémas 
 ## Schéma Logique
