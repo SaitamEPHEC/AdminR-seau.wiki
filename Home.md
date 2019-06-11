@@ -44,6 +44,6 @@ Atelier:
 
 # Schémas 
 ## Schéma Logique
-![Schema Logique](https://github.com/SaitamEPHEC/AdminR-seau/blob/master/Schéma-logique.png)
+![Schéma Logique](https://github.com/SaitamEPHEC/AdminR-seau/blob/master/Schéma-logique.png)
 ## Schéma Physique
-![Schéma logique ](https://github.com/SaitamEPHEC/AdminR-seau/blob/master/Sch%C3%A9ma%20Physique.xml)
+![Schéma Physique](https://github.com/SaitamEPHEC/AdminR-seau/blob/master/Schéma%20Physique.png)
