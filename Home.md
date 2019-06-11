@@ -22,7 +22,7 @@
     5. L'atelier dispose d'un poste de téléphonie permettant de joindre tous les autres départements.
     6. Le directeur et la secrétaire possèdent eux aussi une numéro. Seul la secrétaire peut joindre le directeur. Les deux peuvent appeler autant appeler le personnel intérieur qu'extérieur.
     7. Le plan de numérotation VoIp a été créé comme tel :
-![](http://prntscr.com/o0f8oj)
+![Plan VoIP](http://prntscr.com/o0f8oj)
 
 
 # Schémas 
