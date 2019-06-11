@@ -21,7 +21,8 @@
     4. Les commerciaux sont composés d'un service commercial que l'on appelle, et qui redistribue l'appel aux deux commerciaux. Ils peuvent autant appeler le personnel intérieur qu'extérieur.
     5. L'atelier dispose d'un poste de téléphonie permettant de joindre tous les autres départements.
     6. Le directeur et la secrétaire possèdent eux aussi une numéro. Seul la secrétaire peut joindre le directeur. Les deux peuvent appeler autant appeler le personnel intérieur qu'extérieur.
-    7. Le plan de numérotation VoIp a été créé comme tel :
+    7. Le plan de numérotation VoIp a été créé comme tel :  
+
 Direction :  
    1000 Directeur  
               1001 Secrétaire  
